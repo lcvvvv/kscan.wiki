@@ -23,7 +23,7 @@ export FOFA_KEY=****************348dc164c87e4d5a
 
 然后使用kscan -f 参数即可直接调取Fofa结果
 
-![image-20210915153928393](Kscan v1.5 他Lei了.assets/image-20210915153928393.png)
+![image-20210915153928393](https://raw.githubusercontent.com/lcvvvv/kscan/master/assets/image-20210915153928393.png)
 
 当然关于Fofa模块还有更多的可配置参数便于使用
 
@@ -52,11 +52,11 @@ kscan --fofa-fix-keyword 'region="Xinjiang"&&title"{}"' -f OA
 --check #当使用--scan参数，kscan将对所有来源资产进行指纹识别
 ```
 
-![image-20210915155558950](Kscan v1.5 他Lei了.assets/image-20210915155558950.png)
+![image-20210915155558950](https://raw.githubusercontent.com/lcvvvv/kscan/master/assets/image-20210915155558950.png)
 
 当然，也可以使用--scan参数进行端口扫描
 
-![image-20210915160820925](Kscan v1.5 他Lei了.assets/image-20210915160820925.png)
+![image-20210915160820925](https://raw.githubusercontent.com/lcvvvv/kscan/master/assets/image-20210915160820925.png)
 
 可以看到，绝大部分的关键自查已经高亮显示了，如存在列目录、phpinfo的页面，以及各类数据协议也能够精准的识别。
 
@@ -68,7 +68,7 @@ kscan均采用静态编译，且支持多个平台（windows、linux、drawin）
 
 通常打点成功之后，会进行内网的存活网段探测，目前绝大部分探测的方法都是使用bat、sh脚本使用ping的方式去检测网关的存活性，这种方法单线程，且无法根据存活结果进行进一步的探测。而kscan的--spy模块，可以进行多线程的自动化存活网段探测。仅需要7秒就可以探测完一个B段。
 
-![image-20210915161327193](Kscan v1.5 他Lei了.assets/image-20210915161327193.png)
+![image-20210915161327193](https://raw.githubusercontent.com/lcvvvv/kscan/master/assets/image-20210915161327193.png)
 
 也可以对--spy指定参数，进行多种网络环境的个性化探测
 
@@ -79,7 +79,7 @@ kscan均采用静态编译，且支持多个平台（windows、linux、drawin）
 
 当然，和前面一样，也可以使用--scan参数对探测结果进行扫描
 
-![image-20210915161700765](Kscan v1.5 他Lei了.assets/image-20210915161700765.png)
+![image-20210915161700765](https://raw.githubusercontent.com/lcvvvv/kscan/master/assets/image-20210915161700765.png)
 
 ### 自动化的暴力破解工具
 
@@ -116,7 +116,7 @@ kscan均采用静态编译，且支持多个平台（windows、linux、drawin）
 
 使用起来也非常便携，只需要加上--hydra参数即可
 
-![image-20210915162952888](Kscan v1.5 他Lei了.assets/image-20210915162952888.png)
+![image-20210915162952888](https://raw.githubusercontent.com/lcvvvv/kscan/master/assets/image-20210915162952888.png)
 
 #### Hydra模块的配置
 
